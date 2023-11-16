@@ -1,3 +1,4 @@
+<meta name="robots" content="index">
 ![طراحی سایت](https://codoseo.net/mag/wp-content/uploads/2023/11/site-max.webp)
 طراحی سایت
 
